@@ -1,0 +1,54 @@
+{
+  "source": "CMS Provider Data Catalog \u2014 Hospitals (Timely and Effective Care; Hospital General Information)",
+  "source_url": "https://data.cms.gov/provider-data/topics/hospitals",
+  "releases": {
+    "Timely_and_Effective_Care-Hospital.csv": {
+      "title": "Timely and Effective Care - Hospital",
+      "modified": "2026-10-19",
+      "url": "https://data.cms.gov/provider-data/sites/default/files/resources/0437b5494ac61507ad90f2af6b8085a7_1792599910/Timely_and_Effective_Care-Hospital.csv"
+    },
+    "Timely_and_Effective_Care-State.csv": {
+      "title": "Timely and Effective Care - State",
+      "modified": "2026-10-19",
+      "url": "https://data.cms.gov/provider-data/sites/default/files/resources/c4f74a440cc6ce4ed941fa3c9de2ab58_1792599922/Timely_and_Effective_Care-State.csv"
+    },
+    "Timely_and_Effective_Care-National.csv": {
+      "title": "Timely and Effective Care - National",
+      "modified": "2026-10-19",
+      "url": "https://data.cms.gov/provider-data/sites/default/files/resources/b298b4a8c05addc75d1e9c9c9b2e4706_1792599916/Timely_and_Effective_Care-National.csv"
+    },
+    "Hospital_General_Information_2.csv": {
+      "title": "Hospital General Information",
+      "modified": "2026-10-26",
+      "url": "https://data.cms.gov/provider-data/sites/default/files/resources/d3bf87c5505155f549d603688414f3c6_1793059553/Hospital_General_Information_2.csv"
+    }
+  },
+  "periods": {
+    "ed_volume": "01/01/2024 \u2013 12/31/2024",
+    "ed_time_all": "01/01/2025 \u2013 12/31/2025",
+    "ed_time": "01/01/2025 \u2013 12/31/2025",
+    "ed_time_psych": "01/01/2025 \u2013 12/31/2025",
+    "ed_time_transfer": "01/01/2025 \u2013 12/31/2025",
+    "left_before_seen_pct": "01/01/2024 \u2013 12/31/2024",
+    "head_ct_45min_pct": "01/01/2025 \u2013 12/31/2025"
+  },
+  "national": {
+    "ed_time_all": 168.0,
+    "ed_time": 162.0,
+    "ed_time_psych": 257.0,
+    "ed_time_transfer": 287.0,
+    "left_before_seen_pct": 2.0,
+    "head_ct_45min_pct": 69.0
+  },
+  "national_peer_ed_time": {
+    "low": 123.0,
+    "medium": 165.0,
+    "high": 203.0,
+    "very high": 200.0
+  },
+  "national_top10pct": {
+    "ed_time": 100.0,
+    "left_before_seen_pct": 0.0
+  },
+  "hospitals_with_ed_data": 4655
+}
